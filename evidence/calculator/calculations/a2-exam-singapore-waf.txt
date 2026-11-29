@@ -1,0 +1,58 @@
+Feedback
+Language: English
+Contact Sales 
+Create an AWS Account
+
+Successfully added Amazon CloudFront estimate.
+
+Create estimate: Configure AWS Web Application Firewall (WAF)
+ 
+Info
+Description
+Choose a location typeInfo
+Region
+Choose a Region
+Asia Pacific (Singapore)
+Service settings
+Info
+Number of Web Access Control Lists (Web ACLs) utilized
+Often this is number of AWS resources that you wish to protect using AWS WAF. Note that you can share a web ACL across multiple AWS resources within the same region.
+Value
+Unit
+per month
+Number of Rules added per Web ACL
+Unit
+per month
+Number of Rule Groups per Web ACL
+This only includes custom Rule Groups that you create. It does not include Managed Rule Groups.
+Value
+Unit
+per month
+Number of Rules inside each Rule Group
+Unit
+per month
+Number of Managed Rule Groups per Web ACL
+Managed Rule Groups from AWS Marketplace are charged additional fees as per the seller.
+Value
+Unit
+per month
+Number of web requests received across all web ACLs
+Unit
+million per month
+Show calculations
+Acknowledgement
+AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.Learn more 
+
+
+
+WAF cost (Monthly): 20.40
+Total Upfront cost: 0.00 USD
+Total Monthly cost: 20.40 USD
+Show Details
+Cancel
+Save and view summary
+Save and add service
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

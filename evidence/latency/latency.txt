@@ -1,0 +1,5 @@
+measured 2026-11-29 05:30 UTC, local offset +0600
+region           place            tcp p50 (ms)     tls p50 (ms)     failed
+ap-southeast-1   Singapore                  81              175       0/20
+ap-south-1       Mumbai                     54              116       0/20
+us-east-1        N.Virginia                322              669       0/20

@@ -1,0 +1,70 @@
+Feedback
+Language: English
+Contact Sales 
+Create an AWS Account
+
+Successfully added Amazon Cognito estimate.
+
+Create estimate: Configure Amazon Simple Queue Service (SQS)
+ 
+Info
+Description
+Choose a location typeInfo
+Region
+Choose a Region
+Asia Pacific (Singapore)
+Service Settings
+Info
+Standard queue requests
+Unit
+million per month
+FIFO queue requests
+Unit
+million per month
+Show calculations
+Fair Queues
+Info
+Fair queue requests
+Unit
+million per month
+Show calculations
+Total Fair Queue cost (monthly): 0.00 USD
+Data Transfer
+Info
+Inbound Data Transfer
+Enter the data you expect to transfer into Asia Pacific (Singapore)
+Data transfer from
+Data transfer from
+Enter Amount
+Data amount
+TB per month
+Add inbound data transfer
+
+
+
+
+Outbound Data Transfer
+Enter the data you expect to transfer out of Asia Pacific (Singapore)
+Data transfer to
+Data transfer to
+Enter Amount
+Data amount
+TB per month
+Add outbound data transfer
+Show calculations
+Acknowledgement
+AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.Learn more 
+
+
+
+Total SQS cost (Monthly): 0.60
+Total Upfront cost: 0.00 USD
+Total Monthly cost: 0.60 USD
+Show Details
+Cancel
+Save and view summary
+Save and add service
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

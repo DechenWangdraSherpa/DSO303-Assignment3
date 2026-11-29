@@ -1,0 +1,123 @@
+Feedback
+Language: English
+Contact Sales 
+Create an AWS Account
+
+Successfully added Amazon API Gateway estimate.
+
+Create estimate: Configure AWS Lambda
+ 
+Info
+Description
+Choose a location typeInfo
+Region
+Choose a Region
+Asia Pacific (Singapore)
+Lambda Function - Include Free Tier
+Lambda counts a request each time it starts executing in response to an event notification or invoke call, including test invokes from the console. You are charged for the total number of requests across all your functions. The price depends on the amount of memory you allocate to your function. The Lambda free tier includes 1M free requests per month and 400,000 GB-seconds of compute time per month.
+Lambda Function - Without Free Tier
+Lambda counts a request each time it starts executing in response to an event notification or invoke call, including test invokes from the console. You are charged for the total number of requests across all your functions. The price depends on the amount of memory you allocate to your function. The Lambda free tier discounts are excluded
+Service settings
+Info
+The calculations below exclude free tier discounts.
+Architecture
+Arm
+Number of requests
+Unit
+per month
+Duration of each request (in ms)
+Duration is calculated from the time your code begins executing until it returns or otherwise terminates.
+Amount of memory allocated
+Enter the amount between 128 MB and 10 GB
+Value
+Unit
+MB
+Amount of ephemeral storage allocated
+Enter the amount between 512 MB and 10,240 MB. The first 512 MB are at no additional charge, you only pay for any additional storage that you configure for the function.
+Value
+Unit
+MB
+Show calculations
+Provisioned Concurrency
+Info
+Architecture
+x86
+Concurrency
+Enter the concurrency configured for the function
+Time for which Provisioned Concurrency is enabled
+Enter the time period when Provisioned Concurrency is enabled for your function over the whole month
+Value
+Unit
+hours
+Number of requests for Provisioned Concurrency
+Enter the number of requests that you will make when the function is configured with Provisioned Concurrency
+Value
+Unit
+per month
+Duration of each provisioned request (in ms)
+Duration is calculated from the time your code begins executing until it returns or otherwise terminates.
+Amount of memory allocated
+Enter the amount between 128 MB and 10 GB
+Value
+Unit
+MB
+Show calculations
+Provisioned Concurrency charges: 0 USD
+Monthly compute charges: 0 USD
+Monthly request charges: 0 USD
+Lambda costs for Provisioned Concurrency (monthly): 0.00 USD
+SnapStart
+Info
+Time for which SnapStart is enabled
+Enter the time period when SnapStart is enabled for your function over the whole month
+Value
+Unit
+hours
+Number of cold-starts (i.e. SnapStart restores) Info
+Enter the number of function requests that are cold-starts when SnapStart is enabled
+Amount of memory allocated
+Enter the amount between 128 MB and 10 GB
+Value
+Unit
+MB
+Show calculations
+Lambda@Edge
+Info
+There is no free tier for Lambda@Edge at this time. Lambda@Edge pricing does not vary by region. You are charged for the total number of requests across all your functions executed in all regions.
+Number of requests
+Unit
+per month
+Duration of each request (in ms)
+Duration is calculated from the time your code begins executing until it returns or otherwise terminates.
+Amount of memory allocated
+Enter the amount between 128 MB and 10 GB
+Value
+Unit
+MB
+Show calculations
+Monthly compute charges: 0 USD
+Monthly request charges: 0 USD
+Lambda@Edge costs (monthly): 0.00 USD
+Lambda HTTP Response Streaming
+Info
+The calculations below exclude free tier 100 GB of HTTP response streaming per month.
+Invoke Mode
+Buffered
+There is no additional charge on buffered response.
+Show calculations
+Acknowledgement
+AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.Learn more 
+
+
+
+Lambda cost (Monthly): 5.16
+Total Upfront cost: 0.00 USD
+Total Monthly cost: 5.16 USD
+Show Details
+Cancel
+Save and view summary
+Save and add service
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

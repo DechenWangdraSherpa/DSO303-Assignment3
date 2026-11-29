@@ -1,0 +1,18 @@
+Failure test "az-loss" - stack exams-prod, emulator, 2026-11-29T06:18:14.837Z
+
+== F1 Loss of the Availability Zone that holds the Aurora writer
+06:18:15.494  writer: exams-prod-aurora-writer-a
+06:18:16.241  traffic started: 1 autosave + 1 Aurora read per second
+06:18:31.242  FAILURE: writer AZ lost -> failover-db-cluster to the other AZ
+06:18:33.277  new writer: exams-prod-aurora-reader-b (1.4 s after the failure)
+
+== Measurements
+  autosave (DynamoDB)          30 requests, 0 failed, outage 0 s, slowest 0.1 s
+  tutor read (Aurora)          30 requests, 0 failed, outage 0 s, slowest 0.1 s
+  last acknowledged autosave: draft 45; stored: draft 45
+06:19:05.200  recovery: writer failed back to exams-prod-aurora-writer-a
+
+== Result against the targets
+  RPO measured 0 s   target <= 300 s   MET
+  RTO measured 1.4 s   target <= 3600 s   MET
+  Emulator promotion is near-instant; AWS quotes typically < 30-60 s for Aurora failover.

@@ -1,0 +1,109 @@
+Feedback
+Language: English
+Contact Sales 
+Create an AWS Account
+
+Successfully added AWS Lambda estimate.
+
+Create estimate: Configure Amazon DynamoDB
+ 
+Info
+Description
+Choose a location typeInfo
+Region
+Choose a Region
+Asia Pacific (Singapore)
+Choose DynamoDB features
+
+Choose the DynamoDB features whose pricing you want to estimate.
+
+DynamoDB on-demand capacity
+DynamoDB provisioned capacity
+DynamoDB Accelerator (DAX) clusters
+DynamoDB Streams
+DynamoDB Backup and restore
+DynamoDB change data capture
+DynamoDB Data export to Amazon S3
+DynamoDB Data Import from Amazon S3
+DynamoDB on-demand capacity feature
+Table Class
+Info
+DynamoDB offers two table classes designed to help you optimize for cost. The DynamoDB Standard table class is the default and recommended for the vast majority of workloads. The DynamoDB Standard-Infrequent Access (DynamoDB Standard-IA) table class is optimized for tables that store data that is accessed infrequently, where storage is the dominant cost. Each table class offers different pricing for data storage as well as read and write requests.
+Table class
+Select table class
+Standard
+Data storage
+The calculations in this section exclude AWS Free Tier discounts.
+Data storage size
+Unit
+GB
+Average item size (all attributes)
+Unit
+KB
+Show calculations
+On-demand write settings
+Specify the transaction type of your workload.
+Standard writes
+%
+Transactional writes
+%
+Number of writes
+Unit
+million per month
+Show calculations
+Unit conversions
+Standard writes: 100 / 100 = 1
+Transactional writes: 0 / 100 = 0
+Number of writes: 4.2 million per month * 1000000 multiplier = 4200000 per month
+Pricing calculations
+4 KB average item size / 1 KB = 4.00 unrounded write request units needed per item
+RoundUp (4.000000000) = 4 write request units needed per item
+4,200,000 number of writes x 1 standard portion x 1 write request units for standard writes x 4 write request units needed per item = 16,800,000.00 write request units for standard writes
+4,200,000 number of writes x 0 transactional portion x 2 write request units for transactional writes x 4 write request units needed per item = 0.00 write request units for transactional writes
+16,800,000.00 write request units for standard writes + 0.00 write request units for transactional writes = 16,800,000.00 total write request units
+16,800,000.00 total write request units x 0.00000071 USD = 11.93 USD write request cost
+Monthly write cost (monthly): 11.93 USD
+On-demand read settings
+The calculations in this section exclude AWS Free Tier discounts.
+Specify the read consistency of your workload.
+Eventually consistent percentage
+%
+Strongly consistent percentage
+%
+Transactional percentage
+%
+Number of reads
+Unit
+million per month
+Show calculations
+DynamoDB Backup and restore feature
+Backup and restore
+On-demand backup data storage
+Unit
+GB
+Point-In-Time Recovery (PITR) data storage
+Unit
+GB
+Table data restored
+Unit
+GB
+Show calculations
+Acknowledgement
+AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.Learn more 
+
+
+
+DynamoDB data storage cost (Monthly): 2.85
+Monthly write cost (Monthly): 11.93
+Monthly read cost (Monthly): 0.40
+DynamoDB Backup and restore cost (Monthly): 2.28
+Total Upfront cost: 0.00 USD
+Total Monthly cost: 17.46 USD
+Show Details
+Cancel
+Save and view summary
+Save and add service
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

@@ -1,0 +1,37 @@
+# Local AWS (Floci) for DSO303 Assignment 3 — Online Exams Platform
+# Start:  ./scripts/floci-up.sh      Stop: ./scripts/floci-down.sh
+name: a3-floci
+
+services:
+  floci:
+    image: floci/floci:2.5.0
+    container_name: a3-floci
+    restart: unless-stopped
+    ports:
+      - "4566:4566"            # AWS API endpoint (all services)
+      - "7001-7010:7001-7010"  # RDS / Aurora proxies
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock   # lets Floci start Lambda + Aurora containers
+      - ${A3_FLOCI_DATA:?run ./scripts/floci-up.sh}:/app/data
+    environment:
+      FLOCI_STORAGE_MODE: hybrid
+      FLOCI_STORAGE_PERSISTENT_PATH: /app/data
+      FLOCI_STORAGE_HOST_PERSISTENT_PATH: ${A3_FLOCI_DATA}
+      FLOCI_DOCKER_RESOURCE_NAMESPACE: a3
+      FLOCI_HOSTNAME: floci
+      FLOCI_SERVICES_DOCKER_NETWORK: a3-floci_default
+      FLOCI_SERVICES_RDS_PROXY_BASE_PORT: "7001"
+      FLOCI_SERVICES_RDS_PROXY_MAX_PORT: "7010"
+      FLOCI_SERVICES_LAMBDA_RUNTIME_API_BASE_PORT: "9200"
+      # Load-test settings. The defaults reproduce the Assignment 2 baseline; the fix sets
+      # A3_LAMBDA_MAX_PORT=9223 (24 environments) and A3_WARM_PER_FUNCTION=16 (see load-test/).
+      FLOCI_SERVICES_LAMBDA_RUNTIME_API_MAX_PORT: "${A3_LAMBDA_MAX_PORT:-9209}"
+      FLOCI_SERVICES_LAMBDA_WARM_POOL_MAX_PER_FUNCTION: "${A3_WARM_PER_FUNCTION:-4}"
+      FLOCI_SERVICES_LAMBDA_CONTAINER_IDLE_TIMEOUT_SECONDS: "900"
+    healthcheck:
+      # the image has no curl/wget; bash's /dev/tcp is enough to probe the port
+      test: ["CMD", "bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/4566"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+      start_period: 20s

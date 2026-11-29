@@ -1,0 +1,195 @@
+Feedback
+Language: English
+Contact Sales 
+Create an AWS Account
+
+Successfully added Amazon Aurora PostgreSQL-Compatible DB estimate.
+
+Create estimate: Configure Amazon Simple Storage Service (S3)
+ 
+Info
+Description
+Choose a location typeInfo
+Region
+Choose a Region
+Asia Pacific (Singapore)
+Select S3 Storage classes and other featuresInfo
+
+Select AWS services that you want to estimate
+
+S3 Standard
+S3 Intelligent - Tiering
+S3 Standard - Infrequent Access
+S3 Glacier Flexible Retrieval
+S3 Glacier Deep Archive
+S3 Management and Insights
+S3 Annotations
+S3 One Zone - Infrequent Access
+S3 Vectors
+S3 Object Lambda
+S3 Glacier Instant Retrieval
+Data Transfer
+S3 Express One Zone
+S3 Access Grants
+S3 Files
+S3 Tables
+S3 Standard feature
+S3 Standard
+Info
+The calculations below exclude Free Tier discounts.
+S3 Standard storage
+Unit
+GB per month
+How will data be moved into S3 Standard?
+Automatically calculates PUT, COPY, POST costs for moving data into S3 Standard initially. To compare the cost of current storage in S3 Standard to lifecycling this data to another storage class, you can specify that your storage is already stored in S3 Standard while selecting Lifecycle under the new storage class to capture the upfront cost of moving your data.
+The specified amount of data is already stored in S3 Standard
+PUT, COPY, POST, LIST requests to S3 Standard
+Ongoing monthly number of PUT, COPY, POST or LIST requests
+GET, SELECT, and all other requests from S3 Standard
+Ongoing monthly number of GET, SELECT and all other requests
+Data returned by S3 Select
+Ongoing monthly volume of data returned by S3 Select requests
+Value
+Unit
+GB per month
+Data scanned by S3 Select
+Ongoing monthly volume of data scanned by S3 Select requests
+Value
+Unit
+GB per month
+Show calculations
+S3 Standard - Infrequent Access feature
+S3 Standard - Infrequent Access (S3 Standard-IA)
+Info
+S3 Standard-IA storage
+Unit
+GB per month
+How will data be moved into S3 Standard-IA ?
+Automatically calculates PUT, COPY, POST, Lifecycle costs for moving data into S3 Standard-IA initially. To compare the cost of current storage in S3 Standard-IA to lifecycling this data to another storage class, you can specify that your storage is already stored in S3 Standard-IA while selecting Lifecycle under the new storage class to capture the upfront cost of moving your data.
+The specified amount of data is already stored in S3 Standard-IA
+PUT, COPY, POST, LIST requests to S3 Standard-IA
+Ongoing monthly number of PUT, COPY, POST or LIST requests
+GET, SELECT, and all other requests from S3 Standard-IA
+Ongoing monthly number of GET, SELECT, and all other requests
+Lifecycle Transition requests
+Ongoing monthly number of Lifecycle requests
+Data retrievals
+Ongoing monthly volume of retrieval data
+Value
+Unit
+GB per month
+Data returned by S3 Select
+Ongoing monthly volume of data returned by S3 Select requests
+Value
+Unit
+GB per month
+Data scanned by S3 Select
+Ongoing monthly volume of data scanned by S3 Select reqeusts
+Value
+Unit
+GB per month
+Show calculations
+S3 Glacier Deep Archive feature
+S3 Glacier Deep Archive
+Info
+Storage Settings
+S3 Glacier Deep Archive storage
+Unit
+GB per month
+S3 Glacier Deep Archive Average Object Size
+Used to calculate number of objects which affects metadata overhead and cost of moving data into S3 Glacier Deep Archive. You can find the average object size of your existing S3 data using S3 Storage Lens in the S3 Console.
+Value
+Unit
+MB
+How will data be moved into S3 Glacier Deep Archive?
+Automatically calculates PUT, COPY, POST, Lifecycle costs for moving data into S3 Glacier Deep Archive initially.
+The specified amount of data is already stored in S3 Glacier Deep Archive
+PUT, COPY, POST, LIST requests to S3 Glacier Deep Archive
+Ongoing monthly number of PUT, COPY, POST or LIST requests
+Lifecycle Transitions into S3 Glacier Deep Archive
+Ongoing monthly number of Lifecycle requests
+Restore requests (Standard)
+Ongoing monthly number of Standard Restore requests
+Restore requests (Bulk)
+Ongoing monthly number of Bulk Restore requests
+Data retrievals (Standard)
+Ongoing monthly volume of Standard Restore retrieval data
+Value
+Unit
+GB per month
+Data retrievals (Bulk)
+Ongoing monthly volume of Bulk Restore retrieval data
+Value
+Unit
+GB per month
+Show calculations
+S3 Glacier Instant Retrieval feature
+S3 Glacier Instant Retrieval
+Info
+S3 Glacier Instant Retrieval storage
+Unit
+GB per month
+How will data be moved into S3 Glacier Instant Retrieval?
+Automatically calculates PUT, COPY, POST, Lifecycle costs for moving data into S3 Glacier Instant Retrieval initially. To compare the cost of current storage in S3 Glacier Instant Retrieval to lifecycling this data to another storage class, you can specify that your storage is already stored in S3 Glacier Instant Retrieval while selecting Lifecycle under the new storage class to capture the upfront cost of moving your data.
+The specified amount of data is already stored in S3 Glacier Instant Retrieval
+PUT, COPY, POST, LIST requests to S3 Glacier Instant Retrieval
+Ongoing monthly number of PUT, COPY, POST or LIST requests
+GET, SELECT, and all other requests from S3 Glacier Instant Retrieval
+Ongoing monthly number of GET, SELECT and other requests
+Lifecycle Transition requests
+Ongoing monthly number of Lifecycle requests
+Data Retrievals
+Ongoing monthly volume of Standard Restore retrieval data
+Value
+Unit
+GB per month
+Data returned by S3 Select
+Ongoing monthly volume of data returned by S3 Select requests
+Value
+Unit
+GB per month
+Data scanned by S3 Select
+Ongoing monthly volume of data scanned by S3 Select requests
+Value
+Unit
+GB per month
+Show calculations
+Data Transfer feature
+Data Transfer
+Info
+Inbound Data Transfer
+Enter the data you expect to transfer into Asia Pacific (Singapore)
+Data transfer from
+Data transfer from
+Enter Amount
+Data amount
+TB per month
+Add inbound data transfer
+
+
+
+
+Outbound Data Transfer
+Enter the data you expect to transfer out of Asia Pacific (Singapore)
+Data transfer to
+Internet (0.08 USD - 0.12 USD per GB)
+Enter Amount
+Data amount
+GB per month
+Add outbound data transfer
+Show calculations
+Acknowledgement
+AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.Learn more 
+
+
+
+Total Upfront cost: 0.00 USD
+Total Monthly cost: 57.34 USD
+Show Details
+Cancel
+Save and view summary
+Save and add service
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

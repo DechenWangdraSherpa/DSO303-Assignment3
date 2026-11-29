@@ -1,0 +1,19 @@
+{
+  "name": "az-loss",
+  "startedAt": "2026-11-29T06:18:14.837Z",
+  "autosave": {
+    "total": 30,
+    "failed": 0,
+    "seconds": 0,
+    "slowest": 0.1
+  },
+  "auroraRead": {
+    "total": 30,
+    "failed": 0,
+    "seconds": 0,
+    "slowest": 0.1
+  },
+  "promotionSeconds": 1.4,
+  "acked": 45,
+  "stored": 45
+}

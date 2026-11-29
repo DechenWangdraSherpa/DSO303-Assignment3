@@ -1,0 +1,21 @@
+apigateway   22.75
+lambda       32.62
+dynamodb     52.75
+aurora       306.0
+s3           57.34
+cloudfront   46.64
+waf          20.4
+route53      1.3
+cognito      0.0
+sqs          0.8
+ses          11.2
+cloudwatch   22.09
+kms          3.4
+secrets      1.4
+backup       9.83
+calculator summary shows monthly 588.52 | sum of services 588.52
+exported csv
+exported pdf
+exported json
+link https://calculator.aws/#/estimate?id=bae178ad072eae3ad82828cd1d616df296875d9d
+TOTAL 588.52 failed: []

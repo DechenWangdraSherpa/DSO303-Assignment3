@@ -1,0 +1,182 @@
+Feedback
+Language: English
+Contact Sales 
+Create an AWS Account
+
+Successfully added AWS Secrets Manager estimate.
+
+Create estimate: Configure AWS Backup
+ 
+Info
+Description
+Choose a location typeInfo
+Region
+Choose a Region
+Asia Pacific (Singapore)
+Service SettingsInfo
+
+Select backup resources that you want to estimate
+
+EFS Backup
+VMware Backup
+Timestream Backup
+Storage Gateway Backup
+FSX Backup
+S3 Backup
+Redshift Backup
+RDS Backup
+EBS Backup
+DynamoDB Backup
+Aurora Backup
+Neptune Backup
+DocumentDB Backup
+SAP HANA Backup
+Aurora DSQL Backup
+DynamoDB Backup feature
+DynamoDB
+Info
+Notes
+The Pricing Calculator for AWS Backup only provides estimates for storage costs in standard backup vaults. Data transfers, restores, Backup Audit Manager reports, GET requests, etc are not included in the Pricing Calculator’s estimates. Please refer to AWS Backup’s pricing page for more details.
+The Pricing Calculator presents a single monthly cost representing an average month during the first year of usage. In practice, costs may change each month due to 1) annual growth rate of protected data, and 2) a 'ramp-up' period during onboarding where new backups are being created but none have started deleting or transitioning to cold storage yet.
+While cross-region copy and cross-account copy are not directly supported by the pricing calculator, we recommend creating a separate estimate for each backup copy. Your total storage costs will be the sum of the estimates. Logically air-gapped (LAG) vaults are not natively supported in the Pricing Calculator today, but note that backup copies stored in LAG vaults are charged at a 15% premium to storage in standard vaults.
+If you have a backup plan with multiple rules and the time frames of the two rules overlap, AWS Backup optimizes the backup and takes a backup for the rule with the longer retention time. The Pricing Calculator captures this cost optimization for storage equal to the first full backup, however it currently does not currently capture storage optimizations for subsequent incremental backups so your actual costs may vary from the estimates.
+Any backups in cold storage must be retained in cold storage for at least 90 days. If you delete backups prior to the 90-day minimum, you will be subject to early deletion charges equal to the costs that would have accumulated over the required 90 days. To use cold storage, the backup plan (frequency) must also have at least 1 day of warm storage retention. As the calculator only prices estimates for the first year of usage, the days in warm storage and days in cold storage combined must not exceed 365 days.
+AWS Backup supports incremental backup for select resource types. Please refer to the AWS Backup documentation for more details. For more information on your cost estimates for AWS Backup, please contact AWS Sales Support.
+Amount of primary data to be backed up
+Enter the amount of data used, not provisioned
+Value
+Unit
+GB
+Estimated annual increase in primary data (%)
+Net increase or decrease in primary data over one year
+%
+Estimated daily change of primary data (%)
+Percentage of primary data that is modified on a daily basis. Industry average is 0.2% to 0.5%
+%
+Days in Warm Storage
+Hourly backups warm retention period
+Enter the length of time you will retain each hourly backup
+Value
+Unit
+Days
+Daily backups warm retention period
+Enter the length of time you will retain each daily backup
+Value
+Unit
+Days
+Weekly backups warm retention period
+Enter the number of weeks you will retain each weekly backup
+Value
+Unit
+Weeks
+Monthly backups warm retention period
+Enter the number of months you will retain each monthly backup
+Value
+Unit
+Months
+Days in Cold Storage
+Hourly backups cold retention period
+Enter the length of time you will retain each hourly backup
+Value
+Unit
+Days
+Daily backups cold retention period
+Enter the length of time you will retain each daily backup
+Value
+Unit
+Days
+Weekly backups cold retention period
+Enter the number of weeks you will retain each weekly backup
+Value
+Unit
+Weeks
+Monthly backups cold retention period
+Enter the number of months you will retain each monthly backup
+Value
+Unit
+Months
+Show calculations
+Aurora Backup feature
+Aurora
+Info
+Notes
+The Pricing Calculator for Amazon Web Services Backup only provides estimates for storage costs in standard backup vaults. Data transfers, restores, Backup Audit Manager reports, GET requests, etc are not included in the Pricing Calculator’s estimates. Please refer to Amazon Web Services Backup’s pricing page for more details.
+The Pricing Calculator presents a single monthly cost representing an average month during the first year of usage. In practice, costs may change each month due to 1) annual growth rate of protected data, and 2) a 'ramp-up' period during onboarding where new backups are being created but none have started deleting or transitioning to cold storage yet.
+While cross-region copy and cross-account copy are not directly supported by the pricing calculator, we recommend creating a separate estimate for each backup copy. Your total storage costs will be the sum of the estimates. Logically air-gapped (LAG) vaults are not natively supported in the Pricing Calculator today, but note that backup copies stored in LAG vaults are charged at a 15% premium to storage in standard vaults.
+If you have a backup plan with multiple rules and the time frames of the two rules overlap, Amazon Web Services Backup optimizes the backup and takes a backup for the rule with the longer retention time. The Pricing Calculator captures this cost optimization for storage equal to the first full backup, however it currently does not currently capture storage optimizations for subsequent incremental backups so your actual costs may vary from the estimates.
+Any backups in cold storage must be retained in cold storage for at least 90 days. If you delete backups prior to the 90-day minimum, you will be subject to early deletion charges equal to the costs that would have accumulated over the required 90 days. To use cold storage, the backup plan (frequency) must also have at least 1 day of warm storage retention. As the calculator only prices estimates for the first year of usage, the days in warm storage and days in cold storage combined must not exceed 365 days.
+Amazon Web Services Backup supports incremental backup for select resource types. Please refer to the Amazon Web Services Backup documentation for more details. For more information on your cost estimates for Amazon Web Services Backup, please contact Amazon Web Services Sales Support.
+Resource Information
+Full snapshots are free as long as they are retained within the continuous backup window. For simplicity, the Pricing Calculator assumes that continuous backups are enabled with 35-day retention.
+
+Additionally, continuous backups are not charged for transaction log storage of up to 100% the size of the protected database.
+
+Continuous backups are always on for Aurora DB clusters. To model this in the pricing calculator, you must configure a continuous backup plan with retention of at least one day.
+
+The total billed usage for the automated backup never exceeds the cumulative cluster volume size over the retention period. For example, if your retention period is 7 days, and your cluster volume was 100 GB every day, then the billed automated backup usage never exceeds 700 GB (100 GB * 7).
+
+Amount of primary data to be backed up
+Enter the amount of data used, not provisioned
+Value
+Unit
+GB
+Estimated annual increase in primary data (%)
+Net increase or decrease in primary data over one year
+%
+Estimated daily change of primary data (%)
+Percentage of primary data that is modified on a daily basis. Industry average is 0.2% to 0.5%
+%
+Days in Warm Storage
+Continuous backups warm retention period
+Enter the length of time you will retain continuous backups
+Value
+Unit
+Days
+Hourly backups warm retention period
+Enter the length of time you will retain each hourly backup
+Value
+Unit
+Days
+Daily backups warm retention period
+Enter the length of time you will retain each daily backup
+Value
+Unit
+Days
+Weekly backups warm retention period
+Enter the number of weeks you will retain each weekly backup
+Value
+Unit
+Weeks
+Monthly backups warm retention period
+Enter the number of months you will retain each monthly backup
+Value
+Unit
+Months
+Show calculations
+20 GB starting data size x 1.00 annual growth rate = 20.00 GB ending size of data
+20 GB + 20.00 GB ending size of data = 40.00 GB
+40.00 GB / 2 = 20.00 average amount of data to be backed up (base storage)
+20.00 GB (base storage) x 0.01 daily change rate = 0.20 GB changed daily
+Monthly Cost for Continuous Backup: 0 USD
+Max (0 days, 0 ) = 0 days of full backup retention
+365 days per year - 0 effective days at zero usage - 30 days per month = 335.00 effective days at steady-state usage
+335.00 effective days at steady-state usage / 365 days per year = 0.917808 effective years at steady-state usage
+20.00 GB (base storage) x 0 days x 0.917808 effective years at steady-state usage x 0.023 USD price per GB-month = 0.00 USD
+Monthly Backups - Warm Storage (Monthly Cost): 0 USD
+Total cost (monthly): 0.00 USD
+Acknowledgement
+AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.Learn more 
+
+
+
+Total cost (Monthly): 9.83
+Total Upfront cost: 0.00 USD
+Total Monthly cost: 9.83 USD
+Show Details
+Cancel
+Save and view summary
+Save and add service
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

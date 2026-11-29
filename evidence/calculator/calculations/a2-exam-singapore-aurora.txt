@@ -1,0 +1,124 @@
+Feedback
+Language: English
+Contact Sales 
+Create an AWS Account
+
+Successfully added Amazon DynamoDB estimate.
+
+Create estimate: Configure Amazon Aurora PostgreSQL-Compatible DB
+ 
+Info
+Description
+Choose a location typeInfo
+Region
+Choose a Region
+Asia Pacific (Singapore)
+Aurora PostgreSQL-Compatible Edition
+Provides speed and availability of high-end commercial databases with the simplicity and cost-effectiveness of open source databases.
+Aurora Serverless PostgreSQL-Compatible Edition
+Database capacity automatically scales up or down to meet your application needs.
+Amazon Aurora PostgreSQL Limitless Database
+Scales write throughput and storage by distributing a database workload over multiple Aurora writer instances, while maintaining the ability to use it as a single database.
+Cluster Configuration Option
+Info
+Aurora PostgreSQL Cluster Configuration Option
+Aurora Standard
+Cost effective pricing for many applications with moderate I/O usage (I/O costs <25% of total database costs).
+Pay-per-request I/O charges apply. DB instance and storage prices don't include I/O usage.
+Aurora PostgreSQL Compatible DB instance specifications
+Info
+Quantity
+Enter the number of DB instances that you need including read replicas.
+Selected Instance:
+db.r6g.large
+vCPU: 2
+Memory: 16 GiB
+Network Performance: Up to 10 Gigabit
+Utilization
+With utilization, you still have to stop the instance to get the cost benefit. Utilization only affects OnDemand pricing for instances and not the storage, backups, etc.
+Value
+Unit
+%Utilized/Month
+Pricing model
+OnDemand
+Show calculations
+2 instance(s) x 0.313 USD hourly x (100 / 100 Utilized/Month) x 730 hours in a month = 456.9800 USD (Aurora PostgreSQL Compatible DB)
+Amazon Aurora PostgreSQL-Compatible DB instances cost (monthly): 456.98 USD
+Amazon Aurora PostgreSQL-Compatible DB instances cost (upfront): 0.00 USD
+RDS Proxy
+Info
+Would you be creating an RDS Proxy with the database?
+No
+Show calculations
+Database Storage
+Info
+Storage amount
+Total Storage Size of the Aurora Cluster
+Value
+Unit
+GB
+Baseline IO rate
+Enter the number of IOs per second that your workload consumes during off-peak periods.
+Value
+Unit
+per second
+Peak IO rate
+Enter the maximum number of IOs per second your workload consumes during peak periods.
+Value
+Unit
+per second
+Duration of peak IO activity
+Enter the number of hours per month when your cluster or instance workload operates at peak.
+Value
+Unit
+hours per month
+Show calculations
+CloudWatch Database Insights Pricing for RDS Provisioned Instances
+Info
+Would you be enabling Database Insights with the database?
+No
+Show calculations
+RDS Extended Support
+Info
+Note: You will not be charged for RDS Extended Support until the Extended Support pricing start date for your database major version. To check the pricing start date for your engine, please refer to the Aurora PostgreSQL user guide.
+Do you plan on running an Extended Support major version (PostgreSQL 11 or higher)?
+No
+Please choose the pricing year for RDS Extended Support (Pricing in year 3 is higher than the pricing in the first 2 years)
+Year 1 and Year 2 cost
+Number of hours running on Amazon RDS Extended Support
+Unit
+per month
+Show calculations
+Backup Storage
+Info
+Additional backup storage
+Unit
+GB
+Show calculations
+20 GB x 0.023 USD = 0.46 USD
+Additional backup storage cost (monthly): 0.46 USD
+Snapshot Export
+Info
+Amazon S3 charges for the exported file are extra and not included in this calculation
+Total Size of Backup Processed for Export (GB)
+Unit
+per month
+Show calculations
+Acknowledgement
+AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.Learn more 
+
+
+
+Amazon Aurora PostgreSQL-Compatible DB instances cost (Monthly): 456.98
+Total Storage Cost (Monthly): 14.00
+Additional backup storage cost (Monthly): 0.46
+Total Upfront cost: 0.00 USD
+Total Monthly cost: 471.44 USD
+Show Details
+Cancel
+Save and view summary
+Save and add service
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

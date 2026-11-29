@@ -1,0 +1,72 @@
+Feedback
+Language: English
+Contact Sales 
+Create an AWS Account
+
+Successfully added AWS Backup estimate.
+
+Create estimate: Configure Amazon Virtual Private Cloud (VPC)
+ 
+Info
+Description
+Choose a location typeInfo
+Region
+Choose a Region
+Asia Pacific (Singapore)
+Select VPC service(s) that you want to estimate
+VPN Connection
+Network Access Analyzer
+Reachability Analyzer
+Traffic Mirroring
+Public IPv4 Address
+IPAM
+Data Transfer
+VPC Route Server
+Network Address Translation (NAT) Gateway
+Transit Gateway
+AWS PrivateLink
+Gateway Load Balancer
+Cloud WAN
+Network Address Translation (NAT) Gateway feature
+Service settings
+Info
+Number of NAT Gateways
+Data Processed per NAT Gateway
+Unit
+GB per month
+Show calculations
+Regional NAT Gateway
+Info
+Number of Regional NAT Gateways
+Number of Regional NAT Gateways deployed in your VPCs
+Number of Availability Zones Regional NAT Gateways is active in
+Number of Availability Zones where your Regional NAT Gateway is deployed. Maximum value depends on the number of AZs available in your selected region.
+Data processed per Regional NAT Gateway
+Amount of data processed through each Regional NAT Gateway per month
+Value
+Unit
+GB per month
+Show calculations
+730 hours in a month x 0.059 USD = 43.07 USD per AZ
+43.07 USD per AZ x 2 AZs = 86.14 USD per gateway
+86.14 USD per gateway x 1 gateways = 86.14 USD (Gateway usage hourly cost)
+20 GB per month x 0.059 USD = 1.18 USD (per gateway)
+1.18 USD x 1 gateways = 1.18 USD (all gateways)
+86.14 USD + 1.18 USD = 87.32 USD
+Total Regional NAT Gateway usage and data processing cost (monthly): 87.32 USD
+Acknowledgement
+AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.Learn more 
+
+
+
+Total Regional NAT Gateway usage and data processing cost (Monthly): 87.32
+Total Upfront cost: 0.00 USD
+Total Monthly cost: 87.32 USD
+Show Details
+Cancel
+Save and view summary
+Save and add service
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

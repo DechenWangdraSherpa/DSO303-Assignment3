@@ -1,0 +1,21 @@
+Failure test "db-outage" - stack exams-prod, emulator, 2026-11-29T06:19:13.490Z
+
+== F2 Total loss of the database (both Aurora instances unreachable)
+06:19:17.081  rows committed in results before the failure: 1
+06:19:17.826  traffic started
+06:19:27.826  FAILURE: database stopped (docker stop floci-aws-a3-rds-cluster-0DE6BF436C7140C...)
+06:19:33.086  student submits while the database is down -> HTTP 202 (queued in SQS)
+06:20:13.086  restore: database started
+06:20:14.341  first successful Aurora read 1 s after the restore started
+06:22:35.067  submission made during the outage is marked (SQS redelivery) 142 s after restore
+
+== Measurements
+  autosave (DynamoDB)          47 requests, 0 failed, outage 0 s, slowest 0 s
+  tutor read (Aurora)          47 requests, 45 failed, outage 46.1 s, slowest 1.2 s (HTTP 500)
+  results rows before: 1; after restore (excluding the new one): 1
+  last acknowledged autosave: draft 57; stored: draft 57
+
+== Result against the targets
+  RPO measured 0 s   target <= 300 s   MET
+  RTO measured 46.3 s   target <= 3600 s   MET
+  RTO here includes the 45 s during which the database was deliberately left down.

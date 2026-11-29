@@ -1,0 +1,101 @@
+Feedback
+Language: English
+Contact Sales 
+Create an AWS Account
+
+Successfully added Amazon Simple Queue Service (SQS) estimate.
+
+Create estimate: Configure Amazon Simple Email Service (SES)
+ 
+Info
+Description
+Choose a location typeInfo
+Region
+Choose a Region
+Asia Pacific (Singapore)
+À la carte legacy (Read-Only)
+Amazon SES à la carte pricing (legacy, no longer active for new estimates). Existing saved estimates continue to use this configuration.
+À la carte
+Pay only for what you use across Outbound Sending, Inbound processing (Mail Manager), and Archiving.
+Essentials
+SES Essentials plan packaging Outbound Sending, Inbound processing (Mail Manager), and Archiving.
+Pro
+SES Pro plan packaging Outbound Sending, Inbound processing (Mail Manager), and Archiving.
+Enterprise
+SES Enterprise plan packaging Outbound Sending, Inbound processing (Mail Manager), and Archiving.
+Outbound Sending
+Info
+Email messages sent
+Unit
+per month
+Attachment data sent
+Unit
+GB per month
+Virtual Deliverability Manager – SES Deliverability
+Disable
+Virtual Deliverability Manager – Global Deliverability
+Disable
+Email Validation – Auto Validation
+Disable
+Email Validation – API Validations
+Unit
+per month
+Dedicated IPs - Managed
+Disable
+Global Endpoints
+Disable
+Tenants
+Disable
+Number of tenants
+Number of dedicated IP(standard) addresses
+Show calculations
+Inbound processing and routing (Mail Manager)
+Info
+Number of Emails processed by Mail Manager
+Unit
+per month
+Average size of email processed (in chunks) by Mail Manager
+Unit
+per month
+Number of Open or mTLS Ingress Endpoint(s)
+Unit
+per month
+Number of Emails processed by Vade add-on
+Unit
+per month
+Number of Emails processed by Trend add-on
+Unit
+per month
+Number of Emails processed by Abusix add-on
+Unit
+per month
+Number of Emails processed by Spamhaus add-on
+Unit
+per month
+Show calculations
+Inbound processing and routing (Mail Manager) section total (monthly): 0.00 USD
+Archiving
+Info
+Gigabytes Inserted & Indexed
+Unit
+per month
+Gigabytes Already Stored
+Unit
+per month
+Show calculations
+Acknowledgement
+AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.Learn more 
+
+
+
+SES usage cost (Monthly): 11.20
+Total Upfront cost: 0.00 USD
+Total Monthly cost: 11.20 USD
+Show Details
+Cancel
+Save and view summary
+Save and add service
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

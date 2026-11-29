@@ -1,0 +1,26 @@
+{
+  "name": "a2-normal-singapore",
+  "design": "a2",
+  "profile": "normal",
+  "region": "Asia Pacific (Singapore)",
+  "monthly_usd": {
+    "apigateway": 10.63,
+    "lambda": 453.92,
+    "dynamodb": 17.46,
+    "aurora": 463.24,
+    "s3": 46.2,
+    "cloudfront": 22.72,
+    "waf": 14.4,
+    "route53": 0.9,
+    "cognito": 0.0,
+    "sqs": 0.6,
+    "ses": 3.2,
+    "cloudwatch": 14.04,
+    "kms": 1.9,
+    "secrets": 0.9,
+    "backup": 41.93,
+    "nat": 86.73
+  },
+  "total_usd": 1178.77,
+  "failed": {}
+}

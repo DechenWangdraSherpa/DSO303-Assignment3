@@ -1,0 +1,263 @@
+Feedback
+Language: English
+Contact Sales 
+Create an AWS Account
+
+Successfully added Amazon Simple Storage Service (S3) estimate.
+
+Create estimate: Configure Amazon CloudFront
+ 
+Info
+Description
+Choose a location typeInfo
+Region
+Choose a Region
+Asia Pacific (Mumbai)
+Flat Rate
+Combines CloudFront with multiple AWS services and features into a monthly price with no overage charges. Plans include CDN, WAF, DDoS protection, DNS, logging, serverless edge compute. Plus receive monthly S3 Standard storage credits.
+Pay as you go
+Amazon CloudFront is a fast content delivery network (CDN) service that securely delivers data, videos, applications, and APIs to customers globally with low latency and high transfer speeds. With pay-as-you-go pricing you pay only what you use based on traffic and enabled features.
+CloudFront Edge Locations
+Info
+
+Choose the geographies where your content will be served
+
+CloudFront 1TB Free Tier
+Effective December 1, 2021, the first 1TB per month of data transfer out to the internet and 10 million http/https requests from all Edge locations will be free (excludes CloudFront China). We are working to update the calculator to reflect this expanded offering. In the meantime, please incorporate these changes into your pricing calculator inputs below.
+United States
+Info
+
+Also includes Edge locations in Mexico
+
+Data transfer out to internet
+The first 1,024 GB/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+GB per month
+Data transfer out to origin
+Data Transfer out of Amazon CloudFront to your origin server, such as POST and PUT requests
+Value
+Unit
+GB per month
+Number of requests (HTTPS)
+As an example, for an average object size of 200KB, 1GB of data would mean 5000 requests. The first 10 million requests/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+per month
+Show calculations
+Canada
+Info
+Asia Pacific
+Info
+
+Includes Edge locations in Hong Kong, Indonesia, Philippines, Singapore, South Korea, Taiwan, & Thailand
+
+Data transfer out to internet
+The first 1,024 GB/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+GB per month
+Data transfer out to origin
+Data Transfer out of Amazon CloudFront to your origin server, such as POST and PUT requests
+Value
+Unit
+GB per month
+Number of requests (HTTPS)
+As an example, for an average object size of 200KB, 1GB of data would mean 5000 requests. The first 10 million requests/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+per month
+Show calculations
+Data transfer out to internet cost: 0 USD
+Data transfer out to origin cost: 0 USD
+Requests cost: 0 USD
+CloudFront price Asia Pacific (monthly): 0.00 USD
+Australia
+Info
+
+Also includes Edge locations in New Zealand
+
+Data transfer out to internet
+The first 1,024 GB/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+GB per month
+Data transfer out to origin
+Data Transfer out of Amazon CloudFront to your origin server, such as POST and PUT requests
+Value
+Unit
+GB per month
+Number of requests (HTTPS)
+As an example, for an average object size of 200KB, 1GB of data would mean 5000 requests. The first 10 million requests/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+per month
+Show calculations
+Data transfer out to internet cost: 0 USD
+Data transfer out to origin cost: 0 USD
+Requests cost: 0 USD
+CloudFront price Australia (monthly): 0.00 USD
+Europe
+Info
+
+Also includes Edge locations in Israel
+
+Data transfer out to internet
+The first 1,024 GB/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+GB per month
+Data transfer out to origin
+Data Transfer out of Amazon CloudFront to your origin server, such as POST and PUT requests
+Value
+Unit
+GB per month
+Number of requests (HTTPS)
+As an example, for an average object size of 200KB, 1GB of data would mean 5000 requests. The first 10 million requests/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+per month
+Show calculations
+Data transfer out to internet cost: 0 USD
+Data transfer out to origin cost: 0 USD
+Requests cost: 0 USD
+CloudFront price Europe (monthly): 0.00 USD
+India
+Info
+Data transfer out to internet
+The first 1,024 GB/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+GB per month
+Data transfer out to origin
+Data Transfer out of Amazon CloudFront to your origin server, such as POST and PUT requests
+Value
+Unit
+GB per month
+Number of requests (HTTPS)
+As an example, for an average object size of 200KB, 1GB of data would mean 5000 requests. The first 10 million requests/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+per month
+Show calculations
+Tiered price for: 80 GB
+80 GB x 0.109 USD = 8.72 USD
+Total tier cost = 8.72 USD (Data transfer out to internet from India)
+Data transfer out to internet cost: 8.72 USD
+20 GB x 0.16 USD = 3.20 USD (Data transfer out to origin from India)
+Data transfer out to origin cost: 3.20 USD
+9,000,000 requests x 0.0000012 USD = 10.80 USD (HTTPS requests from India)
+Requests cost: 10.80 USD
+8.72 USD + 3.20 USD + 10.80 USD = 22.72 USD (Total cost India)
+CloudFront price India (monthly): 22.72 USD
+Japan
+Info
+Data transfer out to internet
+The first 1,024 GB/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+GB per month
+Data transfer out to origin
+Data Transfer out of Amazon CloudFront to your origin server, such as POST and PUT requests
+Value
+Unit
+GB per month
+Number of requests (HTTPS)
+As an example, for an average object size of 200KB, 1GB of data would mean 5000 requests. The first 10 million requests/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+per month
+Show calculations
+Data transfer out to internet cost: 0 USD
+Data transfer out to origin cost: 0 USD
+Requests cost: 0 USD
+CloudFront price Japan (monthly): 0.00 USD
+Middle East
+Info
+Data transfer out to internet
+The first 1,024 GB/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+GB per month
+Data transfer out to origin
+Data Transfer out of Amazon CloudFront to your origin server, such as POST and PUT requests
+Value
+Unit
+GB per month
+Number of requests (HTTPS)
+As an example, for an average object size of 200KB, 1GB of data would mean 5000 requests. The first 10 million requests/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+per month
+Show calculations
+Data transfer out to internet cost: 0 USD
+Data transfer out to origin cost: 0 USD
+Requests cost: 0 USD
+CloudFront price Middle East (monthly): 0.00 USD
+South Africa
+Info
+
+Also includes Edge locations in Kenya
+
+Data transfer out to internet
+The first 1,024 GB/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+GB per month
+Data transfer out to origin
+Data Transfer out of Amazon CloudFront to your origin server, such as POST and PUT requests
+Value
+Unit
+GB per month
+Number of requests (HTTPS)
+As an example, for an average object size of 200KB, 1GB of data would mean 5000 requests. The first 10 million requests/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+per month
+Show calculations
+Data transfer out to internet cost: 0 USD
+Data transfer out to origin cost: 0 USD
+Requests cost: 0 USD
+CloudFront price South Africa (monthly): 0.00 USD
+South America
+Info
+Data transfer out to internet
+The first 1,024 GB/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+GB per month
+Data transfer out to origin
+Data Transfer out of Amazon CloudFront to your origin server, such as POST and PUT requests
+Value
+Unit
+GB per month
+Number of requests (HTTPS)
+As an example, for an average object size of 200KB, 1GB of data would mean 5000 requests. The first 10 million requests/month are free. Please manually exclude these from your calculations.
+Value
+Unit
+per month
+Show calculations
+Data transfer out to internet cost: 0 USD
+Data transfer out to origin cost: 0 USD
+Requests cost: 0 USD
+CloudFront price South America (monthly): 0.00 USD
+Discounted Pricing
+Info
+CloudFront Security Savings bundle
+If you signed up for CloudFront Security Savings bundle you could save up to 30% per month on Amazon CloudFront.
+Acknowledgement
+AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.Learn more 
+
+
+
+CloudFront price India (Monthly): 22.72
+Total Upfront cost: 0.00 USD
+Total Monthly cost: 22.72 USD
+Show Details
+Cancel
+Save and view summary
+Save and add service
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

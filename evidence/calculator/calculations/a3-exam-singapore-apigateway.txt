@@ -1,0 +1,85 @@
+Feedback
+Language: English
+Contact Sales 
+Create an AWS Account
+Create estimate: Configure Amazon API Gateway
+ 
+Info
+Description
+Choose a location typeInfo
+Region
+Choose a Region
+Asia Pacific (Singapore)
+HTTP APIs
+Info
+Select the units, number, and frequency for HTTP API requests based on expected volume. The calculations below exclude free tier discounts.
+HTTP API requests units
+The unit will apply to the number of requests you will specify below.
+millions
+Requests
+Unit
+per month
+Average size of each request
+Requests are defined as having 512 KB of data; a request with 513 KB of data is metered as two requests.
+Value
+Unit
+KB
+Show calculations
+REST APIs
+Info
+Select the units, number, and frequency for REST API requests based on expected volume. The calculations below exclude free tier discounts.
+REST API request units
+The unit will apply to the number of requests you will specify below.
+millions
+Requests
+Unit
+per month
+Cache memory size (GB)
+Optional. Choose cache memory size in GB. Dedicated cache memory is billed at an hourly rate.
+None
+Show calculations
+Tiered price total for REST API requests: 0 USD
+0 USD per hour x 730 hours in a month = 0.00 USD for cache memory
+Dedicated cache memory total price: 0.00 USD
+REST API cost (monthly): 0.00 USD
+WebSocket APIs
+Info
+Select the units, number, and frequency for WebSocket messages (sent and received) based on expected volume. The calculations below exclude free tier discounts.
+WebSocket message units
+The unit will apply to the number of messages you will specify below.
+thousands
+Messages
+Unit
+per second
+Average message size
+You may send and receive messages up to 128 kilobytes (KB) in size. Messages are metered in 32 KB increments. So, a 33 KB message is metered as two messages.
+Value
+Unit
+KB
+Average connection duration
+Enter the average duration for each new connection (if the duration is less than 1 second then enter 1 second).
+Value
+Unit
+seconds
+Average connection rate
+Average number of connections per second, minute, hour, or day.
+Value
+Unit
+per second
+Show calculations
+Acknowledgement
+AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.Learn more 
+
+
+
+HTTP API request cost (Monthly): 22.75
+Total Upfront cost: 0.00 USD
+Total Monthly cost: 22.75 USD
+Show Details
+Cancel
+Save and view summary
+Save and add service
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

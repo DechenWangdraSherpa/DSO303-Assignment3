@@ -1,0 +1,11 @@
+Failure test "file-deletion" - stack exams-prod, emulator, 2026-11-29T06:31:42.879Z
+
+== F5 A submitted assignment file is deleted -> S3 versioning
+06:31:43.890  uploaded 2097161 bytes -> HTTP 204; sha256 661779db071fb170...
+06:31:43.890  FAILURE: object deleted
+06:31:45.382  object hidden behind delete marker 49d4aee2-854...
+06:31:47.204  delete marker removed, file downloaded; checksum identical
+
+== Result against the targets
+  RPO measured 0 s   target <= 300 s   MET
+  RTO measured 3.3 s   target <= 3600 s   MET

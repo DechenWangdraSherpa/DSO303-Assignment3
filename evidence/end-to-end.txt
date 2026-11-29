@@ -1,0 +1,69 @@
+
+[1;36m▶ Network: what is left in the VPC[0m
+  NAT gateways: 0
+  exam-api VPC subnets: 0
+  exams-prod-aurora-reader-b	db.serverless	ap-southeast-1c
+  exams-prod-aurora-writer-a	db.serverless	ap-southeast-1c
+
+[1;36m▶ Open exam, autosave, submit[0m
+HTTP 200
+{"saved":true,"savedAt":"2026-11-29T07:10:41.948Z","saves":1}
+HTTP 200
+{"submitted":true,"submittedAt":"2026-11-29T07:10:41.974Z","marking":"queued"}
+HTTP 202
+
+[1;36m▶ Auto-marking (SQS -> marker -> Aurora via Data API)[0m
+{
+  "examId": "DSO303-MIDTERM",
+  "results": [
+    {
+      "student_id": "fdb0001",
+      "score": 2,
+      "max_score": 8,
+      "marked_at": "2026-11-29 06:22:34.651106",
+      "released_at": null
+    },
+    {
+      "student_id": "fwk0001",
+      "score": 2,
+      "max_score": 8,
+      "marked_at": "2026-11-29 06:30:49.792887",
+      "released_at": null
+    },
+    {
+      "student_id": "fwk0002",
+      "score": 2,
+      "max_score": 8,
+      "marked_at": "2026-11-29 06:30:49.778916",
+      "released_at": null
+    },
+    {
+      "student_id": "fwk0003",
+      "score": 2,
+      "max_score": 8,
+
+[1;36m▶ Upload a 5 MB PDF with a presigned POST, tutor gets an email[0m
+  S3 POST -> HTTP 204
+{
+  "submissions": [
+    {
+      "id": 2,
+      "course_id": "DSO303",
+      "assignment_id": "A2",
+      "student_id": "fs30001",
+      "s3_key": "submissions/DSO303/A2/fs30001/1795933903783-thesis.pdf",
+      "size_bytes": 2097161,
+      "received_at": "2026-11-29 06:34:45.809051",
+      "tutor_notified_at": "2026-11-29 06:34:47.711845"
+    },
+    {
+      "id": 1,
+      "course_id": "DSO303",
+      "assignment_id": "A2",
+      "student_id": "student2",
+      "s3_key": "submissions/DSO303/A2/st
+
+[1;36m▶ Release results (tutor)[0m
+{"examId":"DSO303-MIDTERM","released":301}
+HTTP 200
+[1;32m✔ all flows work on the revised architecture[0m

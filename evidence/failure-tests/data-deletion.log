@@ -1,0 +1,18 @@
+Failure test "data-deletion" - stack exams-prod, emulator, 2026-11-29T06:22:51.638Z
+
+== F3 Answers deleted by a faulty script -> DynamoDB point-in-time recovery
+06:23:21.799  40 students are autosaving
+06:23:42.289  FAILURE: script deletes all 40 attempts (last good write 6 s earlier)
+06:24:32.505  script finished; items left for these students: 0
+06:24:32.505  restore-table-to-point-in-time to 2026-11-29T06:23:40Z -> exams-prod-attempts-restore-1795933472505
+06:24:33.890  restored table is ACTIVE; copying the missing items back
+06:25:26.778  copied 40 items back
+
+== Measurements
+  attempts recovered with the exact last acknowledged answer: 40 / 40
+  from first delete to full recovery: 104.5 s, of which restore + copy-back: 78.8 s
+
+== Result against the targets
+  RPO measured 0 s   target <= 300 s   MET
+  RTO measured 104.5 s   target <= 3600 s   MET
+  On AWS a PITR restore takes minutes to hours and grows with table size; LatestRestorableTime lags about 5 minutes.

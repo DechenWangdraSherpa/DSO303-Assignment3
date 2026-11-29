@@ -1,0 +1,30 @@
+
+CloudWatch  ExamPlatform/LoadTest  Run=baseline-peak  (period 60 s)
+minute | requests (Sum) | errors (Sum) | p95 ms (Max) | environments (Max)
+     1 |            500 |            0 |           53 |                  4
+     2 |           1700 |            0 |           49 |                  4
+     3 |           2900 |          603 |          306 |                 10
+     4 |           4096 |         1785 |          252 |                  9
+     5 |           5298 |         2862 |          267 |                  9
+     6 |           4995 |         2917 |          235 |                  9
+total: 19489 requests, 8167 failed (41.91 %), p50 50 ms, p95 202 ms
+
+CloudWatch  ExamPlatform/LoadTest  Run=retest1-ceiling100  (period 60 s)
+minute | requests (Sum) | errors (Sum) | p95 ms (Max) | environments (Max)
+     1 |            900 |            0 |           51 |                  2
+     2 |           1397 |         1232 |        53803 |                 14
+     3 |           3402 |         3402 |         2600 |                 17
+     4 |           4493 |         4180 |        29007 |                 25
+     5 |           4766 |         4766 |        43122 |                 34
+     6 |           3157 |         3157 |        49655 |                 40
+total: 18115 requests, 16737 failed (92.39 %), p50 24839 ms, p95 48931 ms
+
+CloudWatch  ExamPlatform/LoadTest  Run=retest2-warm16  (period 60 s)
+minute | requests (Sum) | errors (Sum) | p95 ms (Max) | environments (Max)
+     1 |            500 |            0 |           33 |                 16
+     2 |           1700 |            0 |           57 |                 16
+     3 |           2900 |            0 |           60 |                 16
+     4 |           4100 |            0 |           64 |                 16
+     5 |           5295 |         2116 |        10112 |                 24
+     6 |           4871 |         2253 |         8190 |                 24
+total: 19366 requests, 4369 failed (22.56 %), p50 39 ms, p95 5103 ms

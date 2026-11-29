@@ -1,0 +1,200 @@
+Feedback
+Language: English
+Contact Sales 
+Create an AWS Account
+
+Successfully added Amazon Simple Email Service (SES) estimate.
+
+Create estimate: Configure Amazon CloudWatch
+ 
+Info
+Description
+Choose a location typeInfo
+Region
+Choose a Region
+Asia Pacific (Singapore)
+Metrics
+Info
+The calculations below exclude free tier discounts.
+Number of Metrics (includes detailed and custom metrics)
+Show calculations
+APIs
+Info
+The calculations below exclude Free Tier discounts.
+GetMetricData: Number of metrics requested
+GetMetricWidgetImage: Number of metrics requested
+Number of other API requests
+GetMetricStatistics, ListMetrics, PutMetricData, GetDashboard, ListDashboards, PutDashboard and DeleteDashboards requests are the other request types which are billed at the same price.
+Show calculations
+Database Insights Pricing for Aurora and RDS Provisioned Instances
+Info
+Number of vCPUs monitored by Database Insights
+Unit
+per hour
+Show calculations
+Database Insights Pricing for Aurora Serverless v2 Instances
+Info
+Number of Aurora Capacity Units (ACUs) monitored by Database Insights
+Unit
+per hour
+Show calculations
+Database Insights for Aurora Serverless v2 Instances cost (monthly): 0.00 USD
+Database Insights Pricing for Aurora Limitless Databases
+Info
+Number of Aurora Capacity Units (ACUs) monitored by Database Insights
+Unit
+per hour
+Show calculations
+Logs
+Info
+The calculations below exclude Free Tier discounts.
+Standard Logs: Data Ingested
+Unit
+GB
+Infrequent Access Logs: Data Ingested
+Unit
+GB
+Standard Logs Delivered to CloudWatch Logs
+VPC and Route53 logs qualify for this pricing.
+Value
+Unit
+GB
+Infrequent Access Logs Delivered to CloudWatch Logs
+Unit
+GB
+Log Storage/Archival (Standard and Vended Logs)
+Log volume archived is estimated to be 15% of Log volume ingested (due to compression). Storage/Archival costs are estimated assuming customer choses a retention period of one (1) month. Default retention setting is ‘never expire’.
+Yes to Store Logs: Assuming 1 month retention
+Logs Delivered to S3: Data Ingested
+VPC flow logs and Global Accelerator flow logs also qualify for this pricing.
+Value
+Unit
+GB
+Logs Delivered to S3: Format Converted to Apache Parquet
+VPC Flow Logs can optionally be delivered to Amazon S3 in an Apache Parquet format
+Disabled
+Show calculations
+Logs Insights Queries (Analyse Log Data)
+Info
+Expected Logs Data scanned
+Unit
+GB
+Show calculations
+CloudWatch Logs Insights cost (monthly): 0.00 USD
+Dashboards and Alarms
+Info
+The calculations for dashboards below include Free Tier discounts.
+Number of Dashboards
+Number of Standard Resolution Alarm Metrics
+Standard Resolution Alarms (60 seconds).
+Number of High Resolution Alarm Metrics
+High Resolution Alarm (10 seconds).
+Number of composite alarms
+Composite alarms can combine any type of CloudWatch alarm. Metric alarms are billed based on the number of metrics per alarm, while composite alarms are billed per alarm unit.
+Number of alarms defined with a Metrics Insights query
+Average number of metrics scanned by each Metrics Insights query
+Show calculations
+Canaries
+Info
+The calculations below include Free Tier discounts.
+Number of Canary runs
+Show calculations
+CloudWatch Synthetics cost (monthly): 0.00 USD
+Contributor Insights for CloudWatch Logs
+Info
+The calculations below exclude Free Tier discounts.
+Number of Contributor Insights rules for CloudWatch
+Total number of matched log events for CloudWatch
+Unit
+million matched log events per month
+Show calculations
+Contributor Insights for DynamoDB
+Info
+The calculations below exclude Free Tier discounts.
+Number of Contributor Insights rules for DynamoDB
+Total number of events for DynamoDB
+Unit
+million events per month
+Show calculations
+Contributor Insights for DynamoDB cost (monthly): 0.00 USD
+Lambda Insights
+Info
+The calculations below exclude Free Tier discounts.
+Number of Lambda functions
+Number of requests per function
+Unit
+per hour
+Show calculations
+RUM
+Info
+The calculations below exclude Free Tier discounts.
+Monthly visits to your web application
+Number of web RUM events per visit
+Web sampling rate
+%
+Monthly visits to your mobile applications
+Number of users or sessions visiting your mobile app per month
+Number of mobile OTEL events and spans or spans per visit
+Average number of OpenTelemetry events or spans generated per mobile app visit. A typical session includes app start, screen views, performance events (core vitals, render, navigation, resource loads), and errors.
+Mobile sampling rate
+Percentage of mobile app sessions to monitor (100% = monitor all sessions)
+%
+Show calculations
+Unit conversions
+Mobile sampling rate: 100 / 100 = 1
+Pricing calculations
+Total RUM cost (monthly): 0.00 USD
+Internet Monitor
+Info
+The calculations below are for a single monitor.
+Number of monitored resources
+Unit
+per hour
+Number of city-networks to be monitored
+Unit
+per hour
+* Internet Monitor publishes diagnostic logs to CloudWatch Logs for your top city-networks by traffic volume (up to 500 city-networks) every 5 minutes. You incur CloudWatch Logs charges for the logs. For more information, see the CloudWatch Logs pricing page.
+Show calculations
+Application Signals
+Info
+Volume of incoming requests
+Unit
+per minute
+Volume of outgoing requests to dependencies
+Unit
+per minute
+Number of Service level objectives (SLO)
+Service level indicator metric period (minutes)
+Show calculations
+Tiered price for: 0.00 signals
+Total tier cost = 0.00 USD (App signals cost)
+Application Signals cost (monthly): 0.00 USD
+Transaction Search & Application Signals
+Info
+Application Signals: Data Ingested
+Volume of data ingested for CloudWatch Application Signals (transaction spans). Pricing is per GB using 3-tier structure.
+Value
+Unit
+GB
+Number of spans indexed as X-Ray trace summaries
+Total count of spans to index as X-Ray trace summaries per month. The first 1% of spans derived from ingested data is included free.
+Show calculations
+Acknowledgement
+AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.Learn more 
+
+
+
+CloudWatch Metrics cost (Monthly): 6.00
+CloudWatch API requests cost (Monthly): 2.00
+CloudWatch Logs Ingested and Storage cost (Monthly): 13.39
+CloudWatch Dashboards and Alarms cost (Monthly): 0.70
+Total Upfront cost: 0.00 USD
+Total Monthly cost: 22.09 USD
+Show Details
+Cancel
+Save and view summary
+Save and add service
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

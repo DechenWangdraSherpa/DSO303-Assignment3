@@ -1,0 +1,40 @@
+Feedback
+Language: English
+Contact Sales 
+Create an AWS Account
+
+Successfully added Amazon CloudWatch estimate.
+
+Create estimate: Configure AWS Key Management Service
+ 
+Info
+Description
+Choose a location typeInfo
+Region
+Choose a Region
+Asia Pacific (Singapore)
+Service settings
+Info
+Number of customer managed Customer Master Keys (CMK)
+Number of symmetric requests
+Number of asymmetric requests except RSA 2048
+Number of asymmetric requests involving RSA 2048
+Number of ECC GenerateDataKeyPair requests
+Number of RSA GenerateDataKeyPair requests
+Show calculations
+Acknowledgement
+AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.Learn more 
+
+
+
+KMS pricing (Monthly): 3.40
+Total Upfront cost: 0.00 USD
+Total Monthly cost: 3.40 USD
+Show Details
+Cancel
+Save and view summary
+Save and add service
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

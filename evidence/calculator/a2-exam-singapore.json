@@ -1,0 +1,358 @@
+{
+	"Name": "My Estimate",
+	"Total Cost": {
+		"monthly": "1362.99",
+		"upfront": "0.00",
+		"12 months": "16355.88"
+	},
+	"Metadata": {
+		"Currency": "USD",
+		"Locale": "en_US",
+		"Created On": "11/29/2026",
+		"Legal Disclaimer": "AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.",
+		"Share Url": "https://calculator.aws/#/estimate?id=96c7a1d6976a3f0efc773adc45e377d374b9c55a"
+	},
+	"Groups": {
+		"Services": [
+			{
+				"Service Name": "Amazon API Gateway",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "22.75",
+					"upfront": "0.00",
+					"12 months": "273.00"
+				},
+				"Properties": {
+					"HTTP API requests units": "millions",
+					"Average size of each request": "4 KB",
+					"REST API request units": "millions",
+					"Cache memory size (GB)": "None",
+					"WebSocket message units": "thousands",
+					"Average message size": "32 KB",
+					"Requests": "18.2 per month"
+				}
+			},
+			{
+				"Service Name": "AWS Lambda",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "459.36",
+					"upfront": "0.00",
+					"12 months": "5512.32"
+				},
+				"Properties": {
+					"Architecture": "Arm",
+					"Amount of ephemeral storage allocated": "512 MB",
+					"Invoke Mode": "Buffered",
+					"Number of requests": "9000000 per month",
+					"Concurrency": "300",
+					"Time for which Provisioned Concurrency is enabled": "200 hours",
+					"Number of requests for Provisioned Concurrency": "9700000 per month"
+				}
+			},
+			{
+				"Service Name": "DynamoDB on-demand capacity",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "47.05",
+					"upfront": "0.00",
+					"12 months": "564.60"
+				},
+				"Properties": {
+					"Table class": "Standard",
+					"Average item size (all attributes)": "4 KB",
+					"Data storage size": "25 GB"
+				}
+			},
+			{
+				"Service Name": "DynamoDB Backup and restore",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "5.70",
+					"upfront": "0.00",
+					"12 months": "68.40"
+				},
+				"Properties": {
+					"Point-In-Time Recovery (PITR) data storage": "25 GB"
+				}
+			},
+			{
+				"Service Name": "Amazon Aurora PostgreSQL-Compatible DB",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "471.44",
+					"upfront": "0.00",
+					"12 months": "5657.28"
+				},
+				"Properties": {
+					"Aurora PostgreSQL Cluster Configuration Option": "Aurora Standard",
+					"Quantity": "2",
+					"Instance type": "db.r6g.large",
+					"Utilization": "100 %Utilized/Month",
+					"Pricing strategy": "OnDemand",
+					"Storage amount": "20 GB",
+					"Additional backup storage": "20 GB"
+				}
+			},
+			{
+				"Service Name": "S3 Standard",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "3.81",
+					"upfront": "0.00",
+					"12 months": "45.72"
+				},
+				"Properties": {
+					"S3 Standard storage": "135 GB per month",
+					"PUT, COPY, POST, LIST requests to S3 Standard": "70000",
+					"GET, SELECT, and all other requests from S3 Standard": "200000"
+				}
+			},
+			{
+				"Service Name": "S3 Standard - Infrequent Access",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "9.60",
+					"upfront": "0.00",
+					"12 months": "115.20"
+				},
+				"Properties": {
+					"S3 Standard-IA storage": "670 GB per month",
+					"Lifecycle Transition requests": "35000"
+				}
+			},
+			{
+				"Service Name": "S3 Glacier Deep Archive",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "15.23",
+					"upfront": "0.00",
+					"12 months": "182.76"
+				},
+				"Properties": {
+					"S3 Glacier Deep Archive Average Object Size": "5 MB",
+					"S3 Glacier Deep Archive storage": "6400 GB per month",
+					"Lifecycle Transitions into S3 Glacier Deep Archive": "35000"
+				}
+			},
+			{
+				"Service Name": "S3 Glacier Instant Retrieval",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "4.70",
+					"upfront": "0.00",
+					"12 months": "56.40"
+				},
+				"Properties": {
+					"S3 Glacier Instant Retrieval storage": "800 GB per month",
+					"Lifecycle Transition requests": "35000"
+				}
+			},
+			{
+				"Service Name": "Data Transfer",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "24.00",
+					"upfront": "0.00",
+					"12 months": "288.00"
+				},
+				"Properties": {
+					"DT Inbound: Not selected": "0 TB per month",
+					"DT Outbound: Internet": "200 GB per month"
+				}
+			},
+			{
+				"Service Name": "Amazon CloudFront",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "46.64",
+					"upfront": "0.00",
+					"12 months": "559.68"
+				},
+				"Properties": {
+					"Data transfer out to internet": "160 GB per month",
+					"Data transfer out to origin": "40 GB per month",
+					"Number of requests (HTTPS)": "19000000 per month"
+				}
+			},
+			{
+				"Service Name": "AWS Web Application Firewall (WAF)",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "20.40",
+					"upfront": "0.00",
+					"12 months": "244.80"
+				},
+				"Properties": {
+					"Number of Web Access Control Lists (Web ACLs) utilized": "1 per month",
+					"Number of Rules added per Web ACL": "1 per month",
+					"Number of Managed Rule Groups per Web ACL": "3 per month"
+				}
+			},
+			{
+				"Service Name": "Amazon Route 53",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "1.30",
+					"upfront": "0.00",
+					"12 months": "15.60"
+				},
+				"Properties": {
+					"Hosted Zones": "1"
+				}
+			},
+			{
+				"Service Name": "Amazon Cognito",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.00",
+					"upfront": "0.00",
+					"12 months": "0.00"
+				},
+				"Properties": {
+					"Optimization Rate for Token Requests": "0",
+					"Optimization Rate for App Clients": "0",
+					"Multi-region replication add-on": "Disabled",
+					"Number of monthly active users (MAU)": "8400"
+				}
+			},
+			{
+				"Service Name": "Amazon Simple Queue Service (SQS)",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.80",
+					"upfront": "0.00",
+					"12 months": "9.60"
+				},
+				"Properties": {
+					"Standard queue requests": "2 million per month"
+				}
+			},
+			{
+				"Service Name": "Amazon Simple Email Service (SES)",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "11.20",
+					"upfront": "0.00",
+					"12 months": "134.40"
+				},
+				"Properties": {
+					"Email messages sent": "112000 per month"
+				}
+			},
+			{
+				"Service Name": "Amazon CloudWatch",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "22.09",
+					"upfront": "0.00",
+					"12 months": "265.03"
+				},
+				"Properties": {
+					"Number of mobile OTEL events and spans or spans per visit": "70",
+					"Mobile sampling rate": "1",
+					"Number of Metrics (includes detailed and custom metrics)": "20",
+					"Number of other API requests": "200000",
+					"Standard Logs: Data Ingested": "19 GB",
+					"Number of Dashboards": "1",
+					"Number of Standard Resolution Alarm Metrics": "7"
+				}
+			},
+			{
+				"Service Name": "AWS Key Management Service",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "3.40",
+					"upfront": "0.00",
+					"12 months": "40.80"
+				},
+				"Properties": {
+					"Number of customer managed Customer Master Keys (CMK)": "1",
+					"Number of symmetric requests": "800000"
+				}
+			},
+			{
+				"Service Name": "AWS Secrets Manager",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "1.40",
+					"upfront": "0.00",
+					"12 months": "16.80"
+				},
+				"Properties": {
+					"Number of secrets": "1",
+					"Average duration of each secret": "30 days",
+					"Number of API calls": "200000 per month"
+				}
+			},
+			{
+				"Service Name": "DynamoDB Backup",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "104.80",
+					"upfront": "0.00",
+					"12 months": "1257.60"
+				},
+				"Properties": {
+					"Estimated daily change of primary data (%)": "0.01",
+					"Estimated annual increase in primary data (%)": "0",
+					"Amount of primary data to be backed up": "25 GB",
+					"Monthly backups warm retention period": "3 Months",
+					"Monthly backups cold retention period": "9 Months",
+					"Daily backups warm retention period": "35 Days"
+				}
+			},
+			{
+				"Service Name": "Aurora Backup",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.00",
+					"upfront": "0.00",
+					"12 months": "0.00"
+				},
+				"Properties": {
+					"Estimated annual increase in primary data (%)": "0",
+					"Estimated daily change of primary data (%)": "0.01",
+					"Amount of primary data to be backed up": "20 GB",
+					"Monthly backups warm retention period": "3 Months",
+					"Daily backups warm retention period": "35 Days"
+				}
+			},
+			{
+				"Service Name": "Network Address Translation (NAT) Gateway",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "87.32",
+					"upfront": "0.00",
+					"12 months": "1047.84"
+				},
+				"Properties": {
+					"Number of Regional NAT Gateways": "1",
+					"Number of Availability Zones Regional NAT Gateways is active in": "2"
+				}
+			}
+		]
+	}
+}

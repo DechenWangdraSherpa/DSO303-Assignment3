@@ -1,0 +1,5 @@
+node_modules/
+app/frontend/config.js
+__pycache__/
+*.zip
+.DS_Store

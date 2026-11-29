@@ -1,0 +1,66 @@
+Feedback
+Language: English
+Contact Sales 
+Create an AWS Account
+
+Successfully added Amazon Route 53 estimate.
+
+Create estimate: Configure Amazon Cognito
+ 
+Info
+Description
+Choose a location typeInfo
+Region
+Choose a Region
+Asia Pacific (Mumbai)
+Cognito Lite Tier
+Cognito Essentials Tier
+Cognito Plus Tier
+Cognito User Pools
+Info
+You will also be charged for data processing by VPC lattice for the resources you share with Deadline Cloud. Additional details are available on the VPC Latticr pricing page.
+Number of monthly active users (MAU)
+A user is counted as a MAU if, within a calendar month, there is an identity operation related to that user, such as sign-up, sign-in, token refresh or password change.
+Users federated through SAML 2.0 or OIDC based identity providers, have a free tier of 50 MAUs
+Number of monthly active users (MAU) who sign in through SAML or OIDC federation
+Enter the number of users who sign-in through SAML or OIDC federation instead of a Cognito User Pool or with social identity providers.
+Multi-region replication add-on
+Enable the Multi-Region Replication (MRR) add-on for Cognito Essentials tier. When enabled, an additional per-MAU charge applies to ALL monthly active users.
+Disabled
+Show calculations
+Cognito Identity Pools
+Info
+There is no charge for Cognito Identity Pools. With Amazon Cognito Identity Pools, you can create unique identities and assign permissions for users. You can also sign in users through social identity providers, such as Facebook, Google, or Apple, or through corporate identity providers with SAML or OIDC and control access to your backend resources.
+Show calculations
+Cognito Identity Pool cost (monthly): 0.00 USD
+Machine to Machine (M2M)
+Info
+Machine 2 Machine
+Number of token requests
+Number of app clients
+Optimization Rate for Token Requests
+%
+Optimization Rate for App Clients
+%
+Multi-region replication add-on
+Enable the Multi-Region Replication (MRR) add-on for Machine-to-Machine (M2M) token requests. When enabled, the MRR-specific token request pricing applies instead of standard pricing.
+Disabled
+Show calculations
+API Quotas
+Info
+Acknowledgement
+AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.Learn more 
+
+
+
+No inputs to display.
+Total Upfront cost: 0.00 USD
+Total Monthly cost: 0.00 USD
+Show Details
+Cancel
+Save and view summary
+Save and add service
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

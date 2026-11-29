@@ -1,0 +1,24 @@
+Failure test "worker-outage" - stack exams-prod, emulator, 2026-11-29T06:26:01.399Z
+
+== F4 Marking worker unavailable at the end of an exam
+06:29:19.285  FAILURE: marker event source mapping disabled
+06:29:29.421  300 students submit: 300 x HTTP 202
+06:29:32.455  marking queue depth: 300   results marked: 0
+06:30:48.169  75 s later, queue depth: 300 (nothing is lost while the worker is down)
+06:30:48.169  restore: mapping enabled again
+06:30:50.593  marked 10/300, queue 290
+06:31:02.558  marked 130/300, queue 170
+06:31:14.514  marked 250/300, queue 50
+06:31:25.802  marked 300/300
+
+== Measurements
+  submissions accepted: 300; marked after recovery: 300; dead-letter queue: 0
+  backlog drained 37.6 s after the worker came back
+  CloudWatch AWS/SQS ApproximateNumberOfMessagesVisible (QueueName=exams-prod-marking):
+    2026-11-29T12:29:00+06:00  Maximum=300
+    2026-11-29T12:30:00+06:00  Maximum=180
+
+== Result against the targets
+  RPO measured 0 s   target <= 300 s   MET
+  RTO measured 126.5 s   target <= 3600 s   MET
+  RTO runs from the failure to the last result marked (includes the deliberate 80 s outage).

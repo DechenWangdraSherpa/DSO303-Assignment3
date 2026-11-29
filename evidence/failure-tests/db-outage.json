@@ -1,0 +1,23 @@
+{
+  "name": "db-outage",
+  "startedAt": "2026-11-29T06:19:13.490Z",
+  "autosave": {
+    "total": 47,
+    "failed": 0,
+    "seconds": 0,
+    "slowest": 0
+  },
+  "auroraRead": {
+    "total": 47,
+    "failed": 45,
+    "seconds": 46.1,
+    "slowest": 1.2,
+    "codes": [
+      500
+    ]
+  },
+  "restoreToFirstReadSeconds": 1,
+  "delayedMarkSeconds": 142,
+  "acked": 57,
+  "stored": 57
+}

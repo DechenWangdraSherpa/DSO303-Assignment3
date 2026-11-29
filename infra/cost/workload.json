@@ -1,0 +1,26 @@
+{
+  "_comment": "Monthly usage that drives every AWS Pricing Calculator estimate. Derivation in docs/cost-report.md, section 1.",
+  "normal": {
+    "api_requests_millions": 8.5, "lambda_requests": 8600000, "pc_requests": 0, "pc_hours": 0,
+    "ddb_storage_gb": 10, "ddb_writes_millions": 4.2, "ddb_reads_millions": 4.3,
+    "acu": 1.2, "aurora_storage_gb": 20, "io_base": 5, "io_peak": 50, "io_peak_hours": 20,
+    "s3_put": 40000, "s3_get": 100000, "s3_dto_tb": 0.12,
+    "cf_dto_gb": 80, "cf_origin_gb": 20, "cf_requests": 9000000, "waf_requests_millions": 9,
+    "dns_millions": 1, "sqs_millions": 1.5, "emails": 32000, "logs_gb": 9, "cw_api": 100000,
+    "kms_requests": 300000, "secret_calls": 100000, "nat_gb": 10
+  },
+  "exam": {
+    "api_requests_millions": 18.2, "lambda_requests": 9000000, "pc_requests": 9700000, "pc_hours": 120,
+    "ddb_storage_gb": 25, "ddb_writes_millions": 13.9, "ddb_reads_millions": 4.8,
+    "acu": 2.0, "aurora_storage_gb": 20, "io_base": 10, "io_peak": 200, "io_peak_hours": 40,
+    "s3_put": 70000, "s3_get": 200000, "s3_dto_tb": 0.2,
+    "cf_dto_gb": 160, "cf_origin_gb": 40, "cf_requests": 19000000, "waf_requests_millions": 19,
+    "dns_millions": 2, "sqs_millions": 2, "emails": 112000, "logs_gb": 19, "cw_api": 200000,
+    "kms_requests": 800000, "secret_calls": 200000, "nat_gb": 20
+  },
+  "common": {
+    "lambda_ms": 60, "lambda_mb": 512, "pc_concurrency": 25, "a2_pc_concurrency": 300, "a2_pc_hours": 200,
+    "ddb_item_kb": 4, "s3_standard_gb": 135, "s3_ia_gb": 670, "s3_gir_gb": 800, "s3_deep_gb": 6400,
+    "mau": 8400, "aurora_backup_extra_gb": 20
+  }
+}

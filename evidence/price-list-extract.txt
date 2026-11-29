@@ -1,0 +1,64 @@
+AWS public price lists, ap-southeast-1, downloaded 2026-11-29
+https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/<offer>/current/ap-southeast-1/index.csv
+
+## AmazonECS.csv published 2026-11-25
+  APS1-Fargate-ARM-vCPU-Hours:perCPU | 0.0404500000 hours | AWS Fargate - ARM - vCPU - Asia Pacific (Singapore)
+  APS1-Fargate-ARM-GB-Hours | 0.0044200000 hours | AWS Fargate - ARM - Memory - Asia Pacific (Singapore)
+## AWSELB.csv published 2026-11-25
+  APS1-LCUUsage | 0.0080000000 LCU-Hrs | $0.008 per used Application load balancer capacity unit-hour (or partial hour)
+  APS1-LoadBalancerUsage | 0.0252000000 Hrs | $0.0252 per Application LoadBalancer-hour (or partial hour)
+## AmazonVPC.csv published 2026-11-25
+  APS1-VpcEndpoint-Bytes | 0.0100000000 GB | $0.01 per GB for upto 1 PB monthly data processed by VPC Endpoints
+  APS1-VpcEndpoint-Bytes | 0.0060000000 GB | $0.006 per GB for more than 1 PB and less than 5 PB monthly data processed by VPC Endpoints
+  APS1-VpcEndpoint-Bytes | 0.0040000000 GB | $0.004 per GB for more than 5 PB monthly data processed by VPC Endpoints
+  APS1-VpcEndpoint-Hours | 0.0130000000 Hrs | $0.013 per VPC Endpoint Hour
+## AmazonS3.csv published 2026-11-27
+  APS1-TimedStorage-INT-AIA-ByteHrs | 0.0050000000 GB-Mo | $0.005 per GB-Month of storage used in Intelligent-Tiering, Archive Instant Access tier
+  APS1-TimedStorage-INT-AA-ByteHrs | 0.0045000000 GB-Mo | $0.0045 per Gigabyte Month for TimedStorage-INT-AA-ByteHrs:IntelligentTieringAAStorage in Asia Pacific (Singap
+  APS1-TimedStorage-INT-DAA-ByteHrs | 0.0020000000 GB-Mo | $0.002 per Gigabyte Month for TimedStorage-INT-DAA-ByteHrs:IntelligentTieringDAAStorage in Asia Pacific (Singa
+  APS1-TimedStorage-GlacierByteHrs | 0.0045000000 GB-Mo | $0.0045 per GB / month of storage used - Amazon Glacier
+  APS1-TimedStorage-ByteHrs | 0.0250000000 GB-Mo | $0.025 per GB - first 50 TB / month of storage used
+  APS1-TimedStorage-ByteHrs | 0.0240000000 GB-Mo | $0.024 per GB - next 450 TB / month of storage used
+  APS1-TimedStorage-ByteHrs | 0.0230000000 GB-Mo | $0.023 per GB - storage used / month over 500 TB
+  APS1-Monitoring-Automation-INT | 0.0000025000 Objects | $0.0025 per 1,000 Objects per month in Intelligent-Tiering
+  APS1-TimedStorage-INT-FA-ByteHrs | 0.0250000000 GB-Mo | $0.025 per GB - first 50 TB / month of storage used in Intelligent-Tiering, Frequent Access Tier
+  APS1-TimedStorage-INT-FA-ByteHrs | 0.0240000000 GB-Mo | $0.024 per GB - next 450 TB / month of storage used in Intelligent-Tiering, Frequent Access Tier
+  APS1-TimedStorage-INT-FA-ByteHrs | 0.0230000000 GB-Mo | $0.023 per GB - over 500 TB / month of storage used in Intelligent-Tiering, Frequent Access Tier
+  APS1-TimedStorage-INT-IA-ByteHrs | 0.0138000000 GB-Mo | $0.0138 per GB-Month of storage used in Intelligent-Tiering, Infrequent Access Tier
+  APS1-TimedStorage-GIR-ByteHrs | 0.0050000000 GB-Mo | $0.005 per GB-Month of storage used in Glacier Instant Retrieval
+  APS1-TimedStorage-SIA-ByteHrs | 0.0138000000 GB-Mo | $0.0138 per GB-Month of storage used in Standard-Infrequent Access
+## AWSXRay.csv published 2026-11-25
+  APS1-XRay-TracesStored | 0.0000050000 traces | AWS X-Ray - Total Traces Stored - Asia Pacific (Singapore)
+## AmazonCloudWatch.csv published 2026-11-25
+  APS1-VendedLog-Bytes | 0.7000000000 GB | $0.70 per GB of vended logs ingested in Standard log class for the first 10TB - Asia Pacific (Singapore)
+  APS1-VendedLog-Bytes | 0.3500000000 GB | $0.35 per GB of vended logs ingested in Standard log class for the next 20TB - Asia Pacific (Singapore)
+  APS1-VendedLog-Bytes | 0.1400000000 GB | $0.14 per GB of vended logs ingested in Standard log class for the next 20TB - Asia Pacific (Singapore)
+  APS1-VendedLog-Bytes | 0.0700000000 GB | $0.07 per GB of vended logs ingested in Standard log class over 50TB - Asia Pacific (Singapore)
+  APS1-TimedStorage-ByteHrs | 0.0300000000 GB-Mo | $0.03 per GB-mo of log storage - Asia Pacific (Singapore)
+  APS1-DataProcessing-Bytes | 0.7000000000 GB | $0.70 per GB custom log data ingested in Standard log class - Asia Pacific (Singapore)
+## AmazonEC2.csv published 2026-11-24
+  APS1-BoxUsage:t4g.large | 0.1486000000 Hrs | $0.1486 per On Demand Red Hat Enterprise Linux with HA t4g.large Instance Hour
+  APS1-BoxUsage:t4g.medium | 0.0424000000 Hrs | $0.0424 per On Demand Linux t4g.medium Instance Hour
+  APS1-BoxUsage:t4g.medium | 0.1062000000 Hrs | $0.1062 per On Demand Red Hat Enterprise Linux with HA t4g.medium Instance Hour
+  APS1-BoxUsage:t4g.large | 0.0848000000 Hrs | $0.0848 per On Demand Linux t4g.large Instance Hour
+## rds-sg.csv published 2026-11-27
+  APS1-Multi-AZUsage:db.t4g.medium | 0.2030000000 Hrs | $ 0.203 per RDS db.t4g.medium Multi-AZ instance hour (or partial hour) running PostgreSQL
+  APS1-Multi-AZUsage:db.r6g.large | 0.5400000000 Hrs | $ 0.54 per RDS db.r6g.large Multi-AZ instance hour (or partial hour) running PostgreSQL
+## rds-sg.csv published 2026-11-27
+  APS1-Aurora:StorageUsage | 0.1100000000 GB-Mo | USD 0.11 per GB-month of consumed storage for Aurora PostgreSQL
+  APS1-InstanceUsage:db.r6g.large | 0.3130000000 Hrs | $ 0.313 per RDS db.r6g.large Single-AZ instance hour (or partial hour) running Aurora PostgreSQL
+  APS1-InstanceUsage:db.r6g.large | 0.2700000000 Hrs | $ 0.27 per RDS db.r6g.large Single-AZ instance hour (or partial hour) running PostgreSQL
+## reserved r6g.large aurora postgres, 1yr
+  ('No Upfront', '0.2417000000', 'Hrs')
+  ('All Upfront', '0.0000000000', 'Hrs')
+  ('All Upfront', '1775', 'Quantity')
+  ('Partial Upfront', '0.1036000000', 'Hrs')
+  ('Partial Upfront', '908', 'Quantity')
+## bk-sg.csv published 2026-11-25
+  APS1-ColdStorage-ByteHrs-DynamoDB | 0.0342000000 GB-month | $0.0342 per GB-month for cold backup storage for DynamoDB
+  APS1-WarmStorage-ByteHrs-DynamoDB | 0.1140000000 GB-month | $0.114 per GB-month for warm backup storage for DynamoDB
+## rds-sg.csv published 2026-11-27
+  APS1-Aurora:BackupUsage | 0.0230000000 GB-Mo | USD 0.023 per GB-month of backup storage exceeding free allocation for Aurora PostgreSQL
+  APS1-RDS:Data-API-Usage | 0.0000004200 API Calls | $0.00000042 per Data API request up to 1B in Asia Pacific (Singapore)
+  APS1-RDS:Data-API-Usage | 0.0000002400 API Calls | $0.00000024 per Data API request over 1B in Asia Pacific (Singapore)
+  APS1-Aurora:ServerlessV2Usage | 0.2000000000 ACU-Hr | USD 0.2 per Aurora Capacity Unit hour running Aurora PostgreSQL Serverless v2

@@ -1,0 +1,19 @@
+{
+  "name": "worker-outage",
+  "startedAt": "2026-11-29T06:26:01.399Z",
+  "submitted": 300,
+  "marked": 300,
+  "drainSeconds": 37.6,
+  "cloudwatch": [
+    {
+      "Timestamp": "2026-11-29T12:29:00+06:00",
+      "Maximum": 300,
+      "Unit": "Count"
+    },
+    {
+      "Timestamp": "2026-11-29T12:30:00+06:00",
+      "Maximum": 180,
+      "Unit": "Count"
+    }
+  ]
+}

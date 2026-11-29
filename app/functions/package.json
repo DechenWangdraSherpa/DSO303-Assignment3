@@ -1,0 +1,11 @@
+{
+  "name": "exam-platform-functions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lambda handlers for the online exams platform (API, marking, uploads, notifications, DB migration)",
+  "dependencies": {},
+  "scripts": {
+    "test": "node --test test/"
+  }
+}
